@@ -1,5 +1,5 @@
 # Java Application CI/CD Pipeline with AWS and DevOps Tools
-
+![Alt text](Host_a_Static_Website_on_AWS.gif)
 This project demonstrates building and deploying a **Java application** using a **DevOps CI/CD pipeline** with **Git, GitHub, Terraform, Jenkins, Maven, Ansible, Docker, and AWS EKS**.  
 The pipeline automates **code version control, infrastructure provisioning, build, containerization, and deployment** to a scalable Kubernetes cluster.
 
